@@ -1,0 +1,12 @@
+# 自动生成的品类包（保留示例）
+packs/*
+!packs/_example.md
+
+# 用户投放的 RAG 资料（保留目录占位）
+references/rag/*
+!references/rag/.gitkeep
+
+# 运行产物
+.cache/
+report/
+*.tmp
